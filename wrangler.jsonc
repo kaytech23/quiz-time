@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "quiz-time",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "quiz-db",
+      "database_id": "89a4f056-4154-4c62-a1ff-1870a0ee3b5c"
+    }
+  ]
+}
